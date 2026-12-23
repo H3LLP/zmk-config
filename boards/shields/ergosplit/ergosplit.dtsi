@@ -1,4 +1,5 @@
 #include <dt-bindings/zmk/matrix_transform.h>
+#include <physical_layouts.dtsi>
 
 / {
     chosen {
@@ -24,5 +25,52 @@
         compatible = "zmk,physical-layout";
         display-name = "Default Layout";
         transform = <&default_transform>;
+        keys
+            = <&key_physical_attrs 100 100    0   55       0    50   105>   // 0
+            , <&key_physical_attrs 100 100  100   20       0   150    70>   // 1
+            , <&key_physical_attrs 100 100  200    0       0   250    50>   // 2
+            , <&key_physical_attrs 100 100  300   30       0   350    80>   // 3
+            , <&key_physical_attrs 100 100  400   60       0   450   110>   // 4
+            , <&key_physical_attrs 100 100  950   60       0  1000   110>   // 5
+            , <&key_physical_attrs 100 100 1050   30       0  1100    80>   // 6
+            , <&key_physical_attrs 100 100 1150    0       0  1200    50>   // 7
+            , <&key_physical_attrs 100 100 1250   20       0  1300    70>   // 8
+            , <&key_physical_attrs 100 100 1350   55       0  1400   105>   // 9
+            , <&key_physical_attrs 100 100    0  155       0    50   205>   // 10
+            , <&key_physical_attrs 100 100  100  120       0   150   170>   // 11
+            , <&key_physical_attrs 100 100  200  100       0   250   150>   // 12
+            , <&key_physical_attrs 100 100  300  130       0   350   180>   // 13
+            , <&key_physical_attrs 100 100  400  160       0   450   210>   // 14
+            , <&key_physical_attrs 100 100  950  160       0  1000   210>   // 15
+            , <&key_physical_attrs 100 100 1050  130       0  1100   180>   // 16
+            , <&key_physical_attrs 100 100 1150  100       0  1200   150>   // 17
+            , <&key_physical_attrs 100 100 1250  120       0  1300   170>   // 18
+            , <&key_physical_attrs 100 100 1350  155       0  1400   205>   // 19
+            , <&key_physical_attrs 100 100    0  255       0    50   305>   // 20
+            , <&key_physical_attrs 100 100  100  220       0   150   270>   // 21
+            , <&key_physical_attrs 100 100  200  200       0   250   250>   // 22
+            , <&key_physical_attrs 100 100  300  230       0   350   280>   // 23
+            , <&key_physical_attrs 100 100  400  260       0   450   310>   // 24
+            , <&key_physical_attrs 100 100  950  260       0  1000   310>   // 25
+            , <&key_physical_attrs 100 100 1050  230       0  1100   280>   // 26
+            , <&key_physical_attrs 100 100 1150  200       0  1200   250>   // 27
+            , <&key_physical_attrs 100 100 1250  220       0  1300   270>   // 28
+            , <&key_physical_attrs 100 100 1350  255       0  1400   305>   // 29
+            , <&key_physical_attrs 100 100    0  355       0    50   405>   // 30
+            , <&key_physical_attrs 100 100  100  320       0   150   370>   // 31
+            , <&key_physical_attrs 100 100  200  300       0   250   350>   // 32
+            , <&key_physical_attrs 100 100  300  330       0   350   380>   // 33
+            , <&key_physical_attrs 100 100  400  360       0   450   410>   // 34
+            , <&key_physical_attrs 100 100  950  360       0  1000   410>   // 35
+            , <&key_physical_attrs 100 100 1050  330       0  1100   380>   // 36
+            , <&key_physical_attrs 100 100 1150  300       0  1200   350>   // 37
+            , <&key_physical_attrs 100 100 1250  320       0  1300   370>   // 38
+            , <&key_physical_attrs 100 100 1350  355       0  1400   405>   // 39
+            , <&key_physical_attrs 100 100  332  460       0   382   510>   // 40
+            , <&key_physical_attrs 100 100  455  490    1500   505   540>   // 41
+            , <&key_physical_attrs 100 100  570  570    3000   620   620>   // 42
+            , <&key_physical_attrs 100 100  780  570 (-3000)   830   620>   // 43
+            , <&key_physical_attrs 100 100  895  490 (-1500)   945   540>   // 44
+            , <&key_physical_attrs 100 100 1018  460       0  1068   510>;  // 45
     };
 };
